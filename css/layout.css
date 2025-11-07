@@ -1,0 +1,92 @@
+@import url("https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Galmuri9";
+  line-height: 1.6;
+  background-color: #ddbfff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header,
+nav,
+main,
+section,
+article,
+aside,
+footer {
+  padding: 20px;
+}
+
+nav {
+  background-color: rgb(239, 218, 255);
+  text-align: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  justify-content: center;
+}
+
+nav a {
+  color: #591a8b;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #ddbfff;
+}
+
+section {
+  margin-top: 4rem;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+  background-size: cover;
+  background-position: center;
+}
+
+footer {
+  background-color: rgb(239, 218, 255);
+  color: #591a8b;
+  text-align: center;
+  padding: 15px;
+}
+
+img {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  img {
+    width: 30rem;
+  }
+}
+
+@media (max-width: 767px) {
+  img {
+    width: 20rem;
+  }
+}
